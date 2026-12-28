@@ -1,0 +1,58 @@
+<!-- made by export_sim.py in the mini-tron-cad repo, change numbers there -->
+<mujoco model="mini_tron"><compiler angle="radian" meshdir="meshes"/>
+<option timestep="0.004" integrator="implicitfast" iterations="6" ls_iterations="10"/>
+<visual><global offwidth="1600" offheight="1200"/><headlight ambient=".45 .45 .45" diffuse=".5 .5 .5"/></visual>
+<default><joint damping="0.6243" armature="0.012" frictionloss="0.05"/><geom condim="3" friction="0.8 0.005 0.0001"/>
+<default class="visual"><geom type="mesh" contype="0" conaffinity="0" group="2" mass="0"/></default>
+<default class="body"><geom contype="0" conaffinity="1" group="3" rgba=".9 .2 .2 .3" solref="0.012 1"/></default><default class="limb"><geom contype="0" conaffinity="1" group="3" rgba=".9 .2 .2 .3" solref="0.012 1"/></default><default class="foot"><geom contype="0" conaffinity="1" group="3" rgba=".2 .7 .2 .5" solref="0.012 1"/></default></default>
+<asset><mesh name="base_0" file="base_0.stl" inertia="shell"/><mesh name="base_1" file="base_1.stl" inertia="shell"/><mesh name="base_2" file="base_2.stl" inertia="shell"/><mesh name="L_hip_0" file="L_hip_0.stl" inertia="shell"/><mesh name="L_hip_1" file="L_hip_1.stl" inertia="shell"/><mesh name="L_thigh_0" file="L_thigh_0.stl" inertia="shell"/><mesh name="L_thigh_1" file="L_thigh_1.stl" inertia="shell"/><mesh name="L_shin_0" file="L_shin_0.stl" inertia="shell"/><mesh name="L_shin_1" file="L_shin_1.stl" inertia="shell"/><mesh name="L_shin_2" file="L_shin_2.stl" inertia="shell"/><mesh name="base_3" file="base_3.stl" inertia="shell"/><mesh name="L_hip_2" file="L_hip_2.stl" inertia="shell"/><mesh name="L_thigh_2" file="L_thigh_2.stl" inertia="shell"/><mesh name="R_hip_0" file="R_hip_0.stl" inertia="shell"/><mesh name="R_hip_1" file="R_hip_1.stl" inertia="shell"/><mesh name="R_thigh_0" file="R_thigh_0.stl" inertia="shell"/><mesh name="R_thigh_1" file="R_thigh_1.stl" inertia="shell"/><mesh name="R_shin_0" file="R_shin_0.stl" inertia="shell"/><mesh name="R_shin_1" file="R_shin_1.stl" inertia="shell"/><mesh name="R_shin_2" file="R_shin_2.stl" inertia="shell"/><mesh name="R_hip_2" file="R_hip_2.stl" inertia="shell"/><mesh name="R_thigh_2" file="R_thigh_2.stl" inertia="shell"/><texture name="grid" type="2d" builtin="checker" rgb1=".78 .80 .84" rgb2=".70 .72 .77" width="256" height="256"/><material name="grid" texture="grid" texrepeat="10 10" texuniform="true"/></asset>
+<worldbody><light pos="0 0 3" dir="0 0 -1" directional="true"/><geom name="floor" type="plane" size="0 0 .1" contype="1" conaffinity="0" material="grid"/>
+<body name="base" pos="0 0 0.32682"><freejoint/><site name="imu" group="4"/><site name="hook_front" pos="-0.024 0 0.1095" size=".003" group="4"/><site name="hook_middle" pos="-0.037 0 0.1095" size=".003" group="4"/><site name="hook_back" pos="-0.05 0 0.1095" size=".003" group="4"/><inertial pos="0.0017722 1.89599e-08 0.0533038" mass="0.64000" fullinertia="0.00188874 0.000808944 0.00147065 6.77381e-10 -6.58205e-06 4.87546e-10"/>
+<geom class="visual" mesh="base_0" rgba=".86 .88 .90 1"/>
+<geom class="visual" mesh="base_1" rgba=".30 .34 .38 1"/>
+<geom class="visual" mesh="base_2" rgba="1 .42 .13 1"/>
+<geom class="visual" mesh="base_3" rgba=".08 .08 .09 1"/>
+<geom name="base_c0" class="body" type="box" pos="-0.0128623 -2.51656e-05 0.0505" size="0.0476173 0.0901239 0.0695"/>
+<geom name="base_c1" class="body" type="box" pos="0.0065 0 0.078001" size="0.025 0.045 0.015"/><geom class="visual" type="box" pos="0.0065 0 0.078001" size="0.025 0.045 0.015" rgba=".35 .45 .75 1"/>
+<body name="L_hip" pos="0 0.064 0"><joint name="L_roll" axis="1 0 0" range="-0.17453 0.69813"/><inertial pos="-0.0421211 0.0249445 0.00720067" mass="0.17300" fullinertia="0.000113886 0.000191967 0.000168594 4.08856e-05 4.19381e-05 -2.11289e-05"/>
+<geom class="visual" mesh="L_hip_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="L_hip_1" rgba=".86 .88 .90 1"/>
+<geom class="visual" mesh="L_hip_2" rgba=".08 .08 .09 1"/>
+<geom name="L_hip_c0" class="body" type="box" pos="-0.0234066 0.0182592 0.0057444" size="0.0541933 0.0339243 0.0392686"/>
+<body name="L_thigh" pos="-0.0616 0.022975 0"><joint name="L_hip" axis="0 1 0" range="-0.43633 0.95993"/><inertial pos="2.74369e-05 0.00179442 -0.113849" mass="0.16500" fullinertia="0.000543988 0.000512089 5.76801e-05 -5.87981e-08 1.26077e-07 -2.76629e-05"/>
+<geom class="visual" mesh="L_thigh_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="L_thigh_1" rgba="1 .42 .13 1"/>
+<geom class="visual" mesh="L_thigh_2" rgba=".08 .08 .09 1"/>
+<geom name="L_thigh_c0" class="limb" type="capsule" fromto="0 0 -0.03 0 0 -0.165" size="0.017"/>
+<body name="L_shin" pos="0 0 -0.165"><joint name="L_knee" axis="0 -1 0" range="0.00000 1.74533"/><inertial pos="-8.63611e-08 0.000327398 -0.0897412" mass="0.06700" fullinertia="0.000220044 0.000207387 1.81519e-05 1.30727e-10 9.29037e-11 -2.35841e-06"/>
+<geom class="visual" mesh="L_shin_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="L_shin_1" rgba="1 .42 .13 1"/>
+<geom class="visual" mesh="L_shin_2" rgba=".09 .09 .10 1"/>
+<geom name="L_shin_c0" class="limb" type="capsule" fromto="0 0 -0.025 0 0 -0.15" size="0.011"/>
+<geom name="L_foot" class="foot" type="sphere" pos="0 0 -0.1694" size="0.009"/><site name="L_foot" pos="0 0 -0.1694" size="0.01035" type="sphere" rgba="0 0 0 0"/></body></body></body>
+<body name="R_hip" pos="0 -0.064 0"><joint name="R_roll" axis="-1 0 0" range="-0.17453 0.69813"/><inertial pos="-0.0421211 -0.0249445 0.00720067" mass="0.17300" fullinertia="0.000113886 0.000191967 0.000168594 -4.08856e-05 4.19381e-05 2.11289e-05"/>
+<geom class="visual" mesh="R_hip_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="R_hip_1" rgba=".86 .88 .90 1"/>
+<geom class="visual" mesh="R_hip_2" rgba=".08 .08 .09 1"/>
+<geom name="R_hip_c0" class="body" type="box" pos="-0.0234066 -0.0182592 0.0057444" size="0.0541933 0.0339243 0.0392686"/>
+<body name="R_thigh" pos="-0.0616 -0.022975 0"><joint name="R_hip" axis="0 1 0" range="-0.43633 0.95993"/><inertial pos="2.74369e-05 -0.00179442 -0.113849" mass="0.16500" fullinertia="0.000543988 0.000512089 5.76801e-05 5.87981e-08 1.26077e-07 2.76629e-05"/>
+<geom class="visual" mesh="R_thigh_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="R_thigh_1" rgba="1 .42 .13 1"/>
+<geom class="visual" mesh="R_thigh_2" rgba=".08 .08 .09 1"/>
+<geom name="R_thigh_c0" class="limb" type="capsule" fromto="0 0 -0.03 0 0 -0.165" size="0.017"/>
+<body name="R_shin" pos="0 0 -0.165"><joint name="R_knee" axis="0 -1 0" range="0.00000 1.74533"/><inertial pos="-8.63611e-08 -0.000327398 -0.0897412" mass="0.06700" fullinertia="0.000220044 0.000207387 1.81519e-05 -1.30727e-10 9.29037e-11 2.35841e-06"/>
+<geom class="visual" mesh="R_shin_0" rgba=".25 .28 .31 1"/>
+<geom class="visual" mesh="R_shin_1" rgba="1 .42 .13 1"/>
+<geom class="visual" mesh="R_shin_2" rgba=".09 .09 .10 1"/>
+<geom name="R_shin_c0" class="limb" type="capsule" fromto="0 0 -0.025 0 0 -0.15" size="0.011"/>
+<geom name="R_foot" class="foot" type="sphere" pos="0 0 -0.1694" size="0.009"/><site name="R_foot" pos="0 0 -0.1694" size="0.01035" type="sphere" rgba="0 0 0 0"/></body></body></body>
+</body></worldbody><contact><pair geom1="L_shin_c0" geom2="R_shin_c0"/><pair geom1="L_shin_c0" geom2="R_foot"/><pair geom1="R_shin_c0" geom2="L_foot"/><pair geom1="L_foot" geom2="R_foot"/><pair geom1="L_thigh_c0" geom2="R_thigh_c0"/><pair geom1="L_thigh_c0" geom2="R_shin_c0"/><pair geom1="R_thigh_c0" geom2="L_shin_c0"/></contact>
+<actuator>
+<general name="L_roll" joint="L_roll" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="-0.17453 0.69813"/>
+<general name="L_hip" joint="L_hip" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="-0.43633 0.95993"/>
+<general name="L_knee" joint="L_knee" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="0.00000 1.74533"/>
+<general name="R_roll" joint="R_roll" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="-0.17453 0.69813"/>
+<general name="R_hip" joint="R_hip" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="-0.43633 0.95993"/>
+<general name="R_knee" joint="R_knee" gainprm="17.0" biastype="affine" biasprm="0 -17.0 0" forcerange="-2.9420 2.9420" ctrlrange="0.00000 1.74533"/></actuator>
+<sensor><gyro name="gyro" site="imu"/><velocimeter name="velocity" site="imu"/><framepos name="L_foot_pos" objtype="site" objname="L_foot"/><framepos name="R_foot_pos" objtype="site" objname="R_foot"/><framelinvel name="L_foot_vel" objtype="site" objname="L_foot"/><framelinvel name="R_foot_vel" objtype="site" objname="R_foot"/><touch name="L_foot_force" site="L_foot"/><touch name="R_foot_force" site="R_foot"/><jointactuatorfrc name="L_roll_torque" joint="L_roll"/><jointactuatorfrc name="L_hip_torque" joint="L_hip"/><jointactuatorfrc name="L_knee_torque" joint="L_knee"/><jointactuatorfrc name="R_roll_torque" joint="R_roll"/><jointactuatorfrc name="R_hip_torque" joint="R_hip"/><jointactuatorfrc name="R_knee_torque" joint="R_knee"/><accelerometer name="accelerometer" site="imu"/></sensor>
+<keyframe><key name="stand" qpos="0 0 0.32682 1 0 0 0 0 0.226404 0.610865 0 0.226404 0.610865" ctrl="0 0.226404 0.610865 0 0.226404 0.610865"/></keyframe></mujoco>

@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<!-- made by export_sim.py in the mini-tron-cad repo, change numbers there -->
+<robot name="mini_tron">
+<link name="base">
+ <inertial><origin xyz="0.0017722 1.89599e-08 0.0533038"/><mass value="0.64000"/><inertia ixx="0.00188874" iyy="0.000808944" izz="0.00147065" ixy="6.77381e-10" ixz="-6.58205e-06" iyz="4.87546e-10"/></inertial>
+ <visual><geometry><mesh filename="meshes/base_0.stl"/></geometry><material name="base_0"><color rgba=".86 .88 .90 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/base_1.stl"/></geometry><material name="base_1"><color rgba=".30 .34 .38 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/base_2.stl"/></geometry><material name="base_2"><color rgba="1 .42 .13 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/base_3.stl"/></geometry><material name="base_3"><color rgba=".08 .08 .09 1"/></material></visual>
+ <collision><origin xyz="-0.0128623 -2.51656e-05 0.0505"/><geometry><box size="0.0952345 0.180248 0.139"/></geometry></collision>
+ <collision><origin xyz="0.0065 0 0.078001"/><geometry><box size="0.05 0.09 0.03"/></geometry></collision>
+</link>
+<link name="L_hip">
+ <inertial><origin xyz="-0.0421211 0.0249445 0.00720067"/><mass value="0.17300"/><inertia ixx="0.000113886" iyy="0.000191967" izz="0.000168594" ixy="4.08856e-05" ixz="4.19381e-05" iyz="-2.11289e-05"/></inertial>
+ <visual><geometry><mesh filename="meshes/L_hip_0.stl"/></geometry><material name="L_hip_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_hip_1.stl"/></geometry><material name="L_hip_1"><color rgba=".86 .88 .90 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_hip_2.stl"/></geometry><material name="L_hip_2"><color rgba=".08 .08 .09 1"/></material></visual>
+ <collision><origin xyz="-0.0234066 0.0182592 0.0057444"/><geometry><box size="0.108387 0.0678485 0.0785371"/></geometry></collision>
+</link>
+<link name="L_thigh">
+ <inertial><origin xyz="2.74369e-05 0.00179442 -0.113849"/><mass value="0.16500"/><inertia ixx="0.000543988" iyy="0.000512089" izz="5.76801e-05" ixy="-5.87981e-08" ixz="1.26077e-07" iyz="-2.76629e-05"/></inertial>
+ <visual><geometry><mesh filename="meshes/L_thigh_0.stl"/></geometry><material name="L_thigh_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_thigh_1.stl"/></geometry><material name="L_thigh_1"><color rgba="1 .42 .13 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_thigh_2.stl"/></geometry><material name="L_thigh_2"><color rgba=".08 .08 .09 1"/></material></visual>
+ <collision><origin xyz="0 0 -0.0975"/><geometry><cylinder radius="0.017" length="0.1350"/></geometry></collision>
+</link>
+<link name="L_shin">
+ <inertial><origin xyz="-8.63611e-08 0.000327398 -0.0897412"/><mass value="0.06700"/><inertia ixx="0.000220044" iyy="0.000207387" izz="1.81519e-05" ixy="1.30727e-10" ixz="9.29037e-11" iyz="-2.35841e-06"/></inertial>
+ <visual><geometry><mesh filename="meshes/L_shin_0.stl"/></geometry><material name="L_shin_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_shin_1.stl"/></geometry><material name="L_shin_1"><color rgba="1 .42 .13 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/L_shin_2.stl"/></geometry><material name="L_shin_2"><color rgba=".09 .09 .10 1"/></material></visual>
+ <collision><origin xyz="0 0 -0.0875"/><geometry><cylinder radius="0.011" length="0.1250"/></geometry></collision>
+</link>
+<link name="R_hip">
+ <inertial><origin xyz="-0.0421211 -0.0249445 0.00720067"/><mass value="0.17300"/><inertia ixx="0.000113886" iyy="0.000191967" izz="0.000168594" ixy="-4.08856e-05" ixz="4.19381e-05" iyz="2.11289e-05"/></inertial>
+ <visual><geometry><mesh filename="meshes/R_hip_0.stl"/></geometry><material name="R_hip_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_hip_1.stl"/></geometry><material name="R_hip_1"><color rgba=".86 .88 .90 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_hip_2.stl"/></geometry><material name="R_hip_2"><color rgba=".08 .08 .09 1"/></material></visual>
+ <collision><origin xyz="-0.0234066 -0.0182592 0.0057444"/><geometry><box size="0.108387 0.0678485 0.0785371"/></geometry></collision>
+</link>
+<link name="R_thigh">
+ <inertial><origin xyz="2.74369e-05 -0.00179442 -0.113849"/><mass value="0.16500"/><inertia ixx="0.000543988" iyy="0.000512089" izz="5.76801e-05" ixy="5.87981e-08" ixz="1.26077e-07" iyz="2.76629e-05"/></inertial>
+ <visual><geometry><mesh filename="meshes/R_thigh_0.stl"/></geometry><material name="R_thigh_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_thigh_1.stl"/></geometry><material name="R_thigh_1"><color rgba="1 .42 .13 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_thigh_2.stl"/></geometry><material name="R_thigh_2"><color rgba=".08 .08 .09 1"/></material></visual>
+ <collision><origin xyz="0 0 -0.0975"/><geometry><cylinder radius="0.017" length="0.1350"/></geometry></collision>
+</link>
+<link name="R_shin">
+ <inertial><origin xyz="-8.63611e-08 -0.000327398 -0.0897412"/><mass value="0.06700"/><inertia ixx="0.000220044" iyy="0.000207387" izz="1.81519e-05" ixy="-1.30727e-10" ixz="9.29037e-11" iyz="2.35841e-06"/></inertial>
+ <visual><geometry><mesh filename="meshes/R_shin_0.stl"/></geometry><material name="R_shin_0"><color rgba=".25 .28 .31 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_shin_1.stl"/></geometry><material name="R_shin_1"><color rgba="1 .42 .13 1"/></material></visual>
+ <visual><geometry><mesh filename="meshes/R_shin_2.stl"/></geometry><material name="R_shin_2"><color rgba=".09 .09 .10 1"/></material></visual>
+ <collision><origin xyz="0 0 -0.0875"/><geometry><cylinder radius="0.011" length="0.1250"/></geometry></collision>
+</link>
+<joint name="L_roll" type="revolute"><parent link="base"/><child link="L_hip"/><origin xyz="0 0.064 0"/><axis xyz="1 0 0"/><limit lower="-0.17453" upper="0.69813" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<joint name="L_hip" type="revolute"><parent link="L_hip"/><child link="L_thigh"/><origin xyz="-0.0616 0.022975 0"/><axis xyz="0 1 0"/><limit lower="-0.43633" upper="0.95993" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<joint name="L_knee" type="revolute"><parent link="L_thigh"/><child link="L_shin"/><origin xyz="0 0 -0.165"/><axis xyz="0 -1 0"/><limit lower="0.00000" upper="1.74533" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<link name="L_foot"><inertial><mass value="0.0001"/><inertia ixx="1e-8" iyy="1e-8" izz="1e-8" ixy="0" ixz="0" iyz="0"/></inertial><collision><geometry><sphere radius="0.009"/></geometry></collision></link>
+<joint name="L_foot_fixed" type="fixed"><parent link="L_shin"/><child link="L_foot"/><origin xyz="0 0 -0.1694"/></joint>
+<joint name="R_roll" type="revolute"><parent link="base"/><child link="R_hip"/><origin xyz="0 -0.064 0"/><axis xyz="-1 0 0"/><limit lower="-0.17453" upper="0.69813" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<joint name="R_hip" type="revolute"><parent link="R_hip"/><child link="R_thigh"/><origin xyz="-0.0616 -0.022975 0"/><axis xyz="0 1 0"/><limit lower="-0.43633" upper="0.95993" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<joint name="R_knee" type="revolute"><parent link="R_thigh"/><child link="R_shin"/><origin xyz="0 0 -0.165"/><axis xyz="0 -1 0"/><limit lower="0.00000" upper="1.74533" effort="2.942" velocity="4.712"/><dynamics damping="0.6243" friction="0.05"/></joint>
+<link name="R_foot"><inertial><mass value="0.0001"/><inertia ixx="1e-8" iyy="1e-8" izz="1e-8" ixy="0" ixz="0" iyz="0"/></inertial><collision><geometry><sphere radius="0.009"/></geometry></collision></link>
+<joint name="R_foot_fixed" type="fixed"><parent link="R_shin"/><child link="R_foot"/><origin xyz="0 0 -0.1694"/></joint>
+</robot>
